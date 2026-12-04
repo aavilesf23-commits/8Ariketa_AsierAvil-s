@@ -151,7 +151,7 @@ fun TxakurraInformazioa(
         )
         Text(
             text = "$adina urte",
-            fontSize = 16.sp,
+            fontSize = 14.sp,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
         Text(
