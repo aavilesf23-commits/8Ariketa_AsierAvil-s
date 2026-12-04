@@ -1,6 +1,5 @@
 package com.example.a8ariketa
 
-import android.R
 import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -16,7 +15,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
@@ -84,7 +82,7 @@ fun TxakurrakAPP(modifier: Modifier = Modifier) {
     LazyColumn(
         modifier = modifier
             .fillMaxSize()
-            .padding(horizontal = 16.dp, vertical = 8.dp),
+            .padding(horizontal = 16.dp, vertical = 0.5.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         items(txakurrak) { txakurra ->
@@ -96,9 +94,9 @@ fun TxakurrakAPP(modifier: Modifier = Modifier) {
 @Composable
 fun TxakurraItem(txakurra: Txakurra, modifier: Modifier = Modifier) {
     Card(
-        modifier = modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(
-            containerColor = Color.Transparent
+            containerColor = MaterialTheme.colorScheme.inversePrimary,
+            contentColor = MaterialTheme.colorScheme.onSurface
         )
     ) {
         Row(
@@ -148,17 +146,18 @@ fun TxakurraInformazioa(
         Text(
             text = izena,
             fontSize = 20.sp,
-            fontWeight = FontWeight.Normal
+            fontWeight = FontWeight.Normal,
+            color = MaterialTheme.colorScheme.primary
         )
         Text(
             text = "$adina urte",
             fontSize = 16.sp,
-            color = Color.DarkGray
+            color = MaterialTheme.colorScheme.onSurfaceVariant
         )
         Text(
             text = deskribapena,
             fontSize = 12.sp,
-            color = Color.Gray
+            color = MaterialTheme.colorScheme.onSurfaceVariant
         )
     }
 }
