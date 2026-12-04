@@ -1,5 +1,6 @@
 package com.example.a8ariketa
 
+import android.R
 import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -154,8 +155,6 @@ fun TxakurraInformazioa(
             fontSize = 16.sp,
             color = Color.DarkGray
         )
-        // Enuntziatuak "adina eta deskribapena" eskatzen du, baina irudian ez da agertzen.
-        // Irudiaren berdina nahi baduzu, ezabatu edo komentatu ondorengo lerroa:
         Text(
             text = deskribapena,
             fontSize = 12.sp,
@@ -168,7 +167,6 @@ fun TxakurraInformazioa(
 @Composable
 fun TxakurraPreview() {
     _8AriketaTheme {
-        // Preview-ak ere JSONetik kargatzen saiatzen da
         TxakurrakAPP()
     }
 }
